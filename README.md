@@ -1,7 +1,7 @@
 
 EX-1 Developing a Simple Webserver
 
-Date:
+Date:1-12-2026
 
 AIM:
 
@@ -40,8 +40,12 @@ Step 10:
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 PROGRAM:
+<img width="535" height="501" alt="Screenshot 2026-12-11 092218" src="https://github.com/user-attachments/assets/70543c53-605c-46fb-b57b-f867f921f62d" />
+
 
 OUTPUT:
+<img width="608" height="515" alt="Screenshot 2026-12-11 092203" src="https://github.com/user-attachments/assets/478abdbc-e73a-48ee-a2e8-d834b65452b1" />
+
 
 RESULT:
 
